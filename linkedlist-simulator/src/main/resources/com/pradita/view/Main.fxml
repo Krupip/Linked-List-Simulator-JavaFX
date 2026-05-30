@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1200.0" style="-fx-background-color: #121314;" styleClass="root" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.pradita.controller.MainController">
+   <children>
+      <Label layoutX="910.0" layoutY="670.0" prefHeight="27.0" prefWidth="290.0" text="Created By: Muhammad Rafif Abrar" textFill="WHITE">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <HBox fx:id="displayArea" alignment="CENTER_LEFT" layoutY="150.0" prefHeight="367.0" prefWidth="1200.0" />
+      <HBox prefHeight="150.0" prefWidth="1200.0" style="-fx-background-color: #191A1B; -fx-border-width: 0 0 1 0; -fx-border-style: solid; -fx-border-color: #2A2B2C;" styleClass="navbar-container">
+         <children>
+            <!-- ===== TAB INSERTION (dengan TextField) ===== -->
+            <VBox prefHeight="150.0" prefWidth="300.0" style="-fx-border-color: #2A2B2C; -fx-border-width: 0 1 0 0; -fx-border-style: solid; -fx-spacing: 5;" styleClass="section">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: #2A2B2C;">
+                     <children>
+                        <Label text="Insertion" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <children>
+                        <Label text="Value:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="inVal1" focusTraversable="false" prefWidth="53.0" promptText="Value" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                        <Button fx:id="inFirstBtn" mnemonicParsing="false" onAction="#handleInsertFirst" styleClass="buttons" stylesheets="@style.css" text="Insert First">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="inLastBtn" mnemonicParsing="false" onAction="#handleInsertLast" styleClass="buttons" stylesheets="@style.css" text="Insert Last">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <children>
+                        <Label text="Value:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="inVal2" focusTraversable="false" prefWidth="53.0" promptText="Value" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                        <Label text="Index:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="inIndex1" prefWidth="50.0" promptText="Index" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                        <Button fx:id="inAtBtn" mnemonicParsing="false" onAction="#handleInsertAt" styleClass="buttons" stylesheets="@style.css" text="Insert at">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="8.0" right="8.0" />
+                     </padding>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" />
+               </padding>
+            </VBox>
+
+            <!-- ===== TAB UPDATE (dengan TextField) ===== -->
+            <VBox layoutX="10.0" layoutY="10.0" prefHeight="150.0" prefWidth="300.0" style="-fx-border-color: #2A2B2C; -fx-border-width: 0 1 0 0; -fx-border-style: solid; -fx-spacing: 5;" styleClass="section">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: #2A2B2C;">
+                     <children>
+                        <Label text="Update" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <children>
+                        <Label text="Old Index:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="upIndex1" focusTraversable="false" prefWidth="53.0" promptText="Index" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                        <Label text="New Value:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="upVal1" focusTraversable="false" prefWidth="53.0" promptText="Value" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                     </children>
+                     <padding>
+                        <Insets left="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="8.0" right="8.0" />
+                     </padding>
+                     <children>
+                        <Button fx:id="upBtn" mnemonicParsing="false" onAction="#handleUpdate" styleClass="buttons" stylesheets="@style.css" text="Update">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="8.0" right="8.0" />
+                     </padding>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" />
+               </padding>
+            </VBox>
+
+            <!-- ===== TAB DELETION (tanpa TextField) ===== -->
+            <VBox layoutX="310.0" layoutY="10.0" prefHeight="150.0" prefWidth="300.0" style="-fx-border-color: #2A2B2C; -fx-border-width: 0 1 0 0; -fx-border-style: solid; -fx-spacing: 5;" styleClass="section">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: #2A2B2C;">
+                     <children>
+                        <Label text="Deletion" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="8.0" styleClass="navRow">
+                     <children>
+                        <Button fx:id="delFirstBtn" mnemonicParsing="false" onAction="#handleDeleteFirst" styleClass="buttons" stylesheets="@style.css" text="Delete First">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button fx:id="delLastBtn" mnemonicParsing="false" onAction="#handleDeleteLast" styleClass="buttons" stylesheets="@style.css" text="Delete Last">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="8.0" right="8.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="8.0" styleClass="navRow">
+                     <children>
+                        <Label text="Index:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="delIndex1" prefHeight="31.0" prefWidth="55.0" promptText="Index" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                        <Button fx:id="delAtBtn" mnemonicParsing="false" onAction="#handleDeleteAt" styleClass="buttons" stylesheets="@style.css" text="Delete At Index">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="8.0" right="8.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="3.0" />
+                     </padding>
+                     <children>
+                        <Button fx:id="delAllBtn" mnemonicParsing="false" onAction="#handleDeleteAll" styleClass="buttons" stylesheets="@style.css" text="Delete All">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" />
+               </padding>
+            </VBox>
+
+            <!-- ===== TAB SEARCH (dengan TextField) ===== -->
+            <VBox layoutX="610.0" layoutY="10.0" prefHeight="150.0" prefWidth="300.0" style="-fx-border-color: #2A2B2C; -fx-border-width: 0 1 0 0; -fx-border-style: solid; -fx-spacing: 5;" styleClass="section">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: #2A2B2C;">
+                     <children>
+                        <Label text="Search" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="3.0" />
+                     </padding>
+                     <children>
+                        <Label text="Value:" textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="seVal1" focusTraversable="false" prefWidth="53.0" promptText="Value" style="-fx-background-color: none; -fx-border-width: 1; -fx-border-color: #2A2B2C; -fx-text-fill: white;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextField>
+                        <Button fx:id="seBtn" mnemonicParsing="false" onAction="#handleSearch" styleClass="buttons" stylesheets="@style.css" text="Search">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="3.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="3.0" styleClass="navRow">
+                     <padding>
+                        <Insets left="3.0" />
+                     </padding>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" />
+               </padding>
+            </VBox>
+         </children>
+      </HBox>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutY="553.0" prefHeight="150.0" prefWidth="400.0">
+         <content>
+            <VBox fx:id="vBoxHistory" prefHeight="150.0" prefWidth="398.0" style="-fx-background-color: #191A1B;" />
+         </content>
+      </ScrollPane>
+      <HBox alignment="CENTER" layoutY="517.0" prefHeight="35.0" prefWidth="400.0" style="-fx-background-color: #2A2B2C;">
+         <children>
+            <Label text="History Log" textFill="WHITE">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,8 @@
+.buttons {
+    -fx-background-color: #2A2B2C;
+    -fx-text-fill: white
+}
+
+.buttons:hover {
+    -fx-background-color: #2980b9;
+}
